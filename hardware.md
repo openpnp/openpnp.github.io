@@ -20,6 +20,8 @@ Machines
 
 [Pick and Place Machine](https://github.com/richardklingler/openpnp) by Richard Klingler
 
+[OpenKayo](https://github.com/superhouse/openkayo) by Jonathan Oxer - a GCode protocol converter to allow Kayo A4 machines to be controlled by OpenPnP.
+
 Motion Controllers
 ------------------
 
